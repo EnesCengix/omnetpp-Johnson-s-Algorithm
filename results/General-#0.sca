@@ -1,0 +1,51 @@
+version 3
+run General-0-20240524-01:46:59-35180
+attr configname General
+attr datetime 20240524-01:46:59
+attr datetimef 20240524-014659
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network JohnsonNetwork
+attr processid 35180
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network JohnsonNetwork
+config sim-time-limit 1000s
+
+par JohnsonNetwork.nodeA.out.channel typename "\"ned.DelayChannel\""
+par JohnsonNetwork.nodeA.out.channel disabled false
+attr mutable ""
+par JohnsonNetwork.nodeA.out.channel delay 1s
+attr mutable ""
+attr unit s
+par JohnsonNetwork.nodeB.out.channel typename "\"ned.DelayChannel\""
+par JohnsonNetwork.nodeB.out.channel disabled false
+attr mutable ""
+par JohnsonNetwork.nodeB.out.channel delay 1s
+attr mutable ""
+attr unit s
+par JohnsonNetwork.nodeC.out.channel typename "\"ned.DelayChannel\""
+par JohnsonNetwork.nodeC.out.channel disabled false
+attr mutable ""
+par JohnsonNetwork.nodeC.out.channel delay 1s
+attr mutable ""
+attr unit s
+par JohnsonNetwork.nodeD.out.channel typename "\"ned.DelayChannel\""
+par JohnsonNetwork.nodeD.out.channel disabled false
+attr mutable ""
+par JohnsonNetwork.nodeD.out.channel delay 1s
+attr mutable ""
+attr unit s
+par JohnsonNetwork.nodeA typename "\"Node\""
+par JohnsonNetwork.nodeB typename "\"Node\""
+par JohnsonNetwork.nodeC typename "\"Node\""
+par JohnsonNetwork.nodeD typename "\"Node\""
+par JohnsonNetwork typename "\"JohnsonNetwork\""
+
